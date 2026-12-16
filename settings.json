@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "MilkDogs.aternos.me:62142",
+    "port": 62142,
     "version": "",
     "try-creative": false
   },
